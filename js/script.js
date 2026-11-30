@@ -22,17 +22,15 @@ const GALLERY_ITEMS = [
   { category: 'portraits',   title: 'At the Plate',           src: 'images/portraits/DSC03156.jpg' },
   { category: 'portraits',   title: 'Between Innings',        src: 'images/portraits/DSC03152.jpg' },
   { category: 'portraits',   title: 'Golden Hour',            src: 'images/portraits/IMG_1521.jpg' },
-  { category: 'events',      title: 'Club Collaboration',     src: 'images/events/DSC09184.jpg' },
-  { category: 'events',      title: 'Hang Time',              src: 'images/events/IMG_2261.jpg' },
-  { category: 'events',      title: 'Carnival Hoops',          src: 'images/events/IMG_2269.jpg' },
+  { category: 'events',      title: 'Club Collaboration',     src: 'images/events/club-collaboration-v2.jpg' },
   { category: 'events',      title: 'Summer BBQ',             src: 'images/events/DSC00130-2.jpg', pos: '53% 50%' },
-  { category: 'events',      title: 'Man Behind the Grill',    src: 'images/events/DSC09977.jpg' },
+  { category: 'events',      title: 'Tug of War',             src: 'images/events/tug-of-war.jpg' },
   { category: 'landscape',   title: 'Harbourfront at Sunset',  src: 'images/landscape/DSC08844-6.jpg' },
   { category: 'landscape',   title: 'Boardwalk Skyline',       src: 'images/landscape/DSC08803-4.jpg' },
   { category: 'product',     title: 'Milk n Matcha',          src: 'images/product/DSC09534-3.jpg' },
-  { category: 'product',     title: 'Dim Sum Spread',         src: 'images/product/DSC09433-2.jpg' },
   { category: 'product',     title: 'Sweet Endings',          src: 'images/product/DSC04328.jpg' },
   { category: 'product',     title: 'Fresh Cut',              src: 'images/product/DSC04261-2.jpg' },
+  { category: 'product',     title: 'Brand Logo',        src: 'images/product/behind-the-mesh.jpg' },
 ];
 
 const CATEGORY_LABELS = {
