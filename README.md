@@ -13,18 +13,16 @@ npx serve .
 
 ## 1. Add your photos
 
-Real photos are already loaded for every category (2 events, 2 headshots,
-2 portraits, 2 graduations, 2 landscape, 4 product) — resized to a 1800px
-max edge and compressed for fast loading. The only placeholder left is the
-photographer portrait in the About section.
+Real photos are already loaded for every category, resized to a 1800px
+max edge and compressed for fast loading.
 
 Folders are set up per category:
 
 ```
-images/events/
-images/headshots/
-images/portraits/
 images/graduations/
+images/headshots/   (headshots and portraits)
+images/events/
+images/sports/
 images/landscape/
 images/product/
 ```
@@ -33,7 +31,7 @@ To add more, drop photos into the matching folder, then open `js/script.js`
 and edit the `GALLERY_ITEMS` list near the top. Each entry looks like this:
 
 ```js
-{ category: 'portraits', title: 'Golden Hour Session', src: 'images/portraits/1.jpg' }
+{ category: 'sports', title: 'Faceoff', src: 'images/sports/faceoff.jpg' }
 ```
 
 - Set `src` to the file's path to show the real photo.
@@ -41,8 +39,8 @@ and edit the `GALLERY_ITEMS` list near the top. Each entry looks like this:
   an image for that slot).
 - Add or remove entries freely — the gallery and lightbox rebuild
   automatically from this list.
-- `category` must be one of: `events`, `headshots`, `portraits`,
-  `graduations`, `landscape`, `product` (these match the filter buttons).
+- `category` must be one of: `graduations`, `headshots`, `events`,
+  `sports`, `landscape`, `product` (these match the filter buttons).
 
 Photos roughly 1200px on the long edge, compressed as JPG/WebP, will keep
 the site fast.

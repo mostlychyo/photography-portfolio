@@ -8,10 +8,10 @@
    subfolder and set "src" to its path, e.g. "images/headshots/1.jpg".
    Leave "src" empty ("") to keep showing a placeholder tile.
    category values must match the filter buttons' data-filter:
-   events | headshots | portraits | graduations | landscape | product
+   graduations | headshots | events | sports | landscape | product
    ------------------------------------------------------------- */
 const GALLERY_ITEMS = [
-  { category: 'graduations', title: 'Bachelor of Science',    src: 'images/graduations/IMG_9684.jpg' },
+  { category: 'graduations', title: 'Bachelor of Science',    src: 'images/graduations/bachelor-of-science-v2.jpg' },
   { category: 'graduations', title: 'Social Science',         src: 'images/graduations/IMG_9645-2.jpg' },
   { category: 'graduations', title: 'Last Study Session',     src: 'images/graduations/IMG_9656.jpg' },
   { category: 'graduations', title: 'Walk to Convocation',    src: 'images/graduations/IMG_0121.jpg' },
@@ -19,12 +19,16 @@ const GALLERY_ITEMS = [
   { category: 'graduations', title: 'Kindergarten Cap',       src: 'images/graduations/IMG_8099.jpg', pos: '30% 50%' },
   { category: 'headshots',   title: 'Headshot',               src: 'images/headshots/DSC08547.jpg', pos: '50% 27%' },
   { category: 'headshots',   title: 'Headshot',               src: 'images/headshots/DSC03114-3.jpg' },
-  { category: 'portraits',   title: 'At the Plate',           src: 'images/portraits/DSC03156.jpg' },
-  { category: 'portraits',   title: 'Between Innings',        src: 'images/portraits/DSC03152.jpg' },
-  { category: 'portraits',   title: 'Golden Hour',            src: 'images/portraits/IMG_1521.jpg' },
+  { category: 'headshots',   title: 'Golden Hour',            src: 'images/headshots/IMG_1521.jpg' },
   { category: 'events',      title: 'Club Collaboration',     src: 'images/events/club-collaboration-v2.jpg' },
   { category: 'events',      title: 'Summer BBQ',             src: 'images/events/DSC00130-2.jpg', pos: '53% 50%' },
   { category: 'events',      title: 'Tug of War',             src: 'images/events/tug-of-war.jpg' },
+  { category: 'sports',      title: 'At the Plate',           src: 'images/sports/DSC03156.jpg' },
+  { category: 'sports',      title: 'Between Innings',        src: 'images/sports/DSC03152.jpg' },
+  { category: 'sports',      title: 'Bench Watch',           src: 'images/sports/bench-v2.jpg' },
+  { category: 'sports',      title: 'Between the Pipes',      src: 'images/sports/goalie-v2.jpg' },
+  { category: 'sports',      title: 'Faceoff',                src: 'images/sports/faceoff-v3.jpg' },
+  { category: 'sports',      title: 'Chase',                  src: 'images/sports/chase-v2.jpg' },
   { category: 'landscape',   title: 'Harbourfront at Sunset',  src: 'images/landscape/DSC08844-6.jpg' },
   { category: 'landscape',   title: 'Boardwalk Skyline',       src: 'images/landscape/DSC08803-4.jpg' },
   { category: 'product',     title: 'Milk n Matcha',          src: 'images/product/DSC09534-3.jpg' },
@@ -34,8 +38,8 @@ const GALLERY_ITEMS = [
 ];
 
 const CATEGORY_LABELS = {
-  events: 'Event', headshots: 'Headshot', portraits: 'Portrait',
-  graduations: 'Graduation', landscape: 'Landscape', product: 'Product'
+  events: 'Event', headshots: 'Headshot + Portrait',
+  graduations: 'Graduation', sports: 'Sports', landscape: 'Landscape', product: 'Product'
 };
 
 /* -------------------------------------------------------------
